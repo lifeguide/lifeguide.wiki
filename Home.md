@@ -4,5 +4,5 @@
 
 And some more stuff.
 
-Link to the other [[Test1|test]] page.
+Link to the other [[test|Test1]] page.
  

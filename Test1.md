@@ -1,3 +1,3 @@
 # Second test page
 
-Link back to the [[Home|main]] page.
+Link back to the [[main|Home]] page.
