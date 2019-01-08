@@ -4,5 +4,5 @@
 
 And some more stuff.
 
-Link to an [[test1|internal page]].
+Link to the other [[Test1|test]] page.
  
